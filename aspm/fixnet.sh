@@ -12,7 +12,6 @@ fi
 
 _devices_registers="
 8086:125c b0
-8086:272b 80
 "
 
 printf '%s\n' "${_devices_registers}" | grep '.' | while read -r _device _register
