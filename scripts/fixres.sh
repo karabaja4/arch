@@ -13,6 +13,7 @@ ${HOME}/arch/wall/exodus_v06_5120x2880.png
 "
 
 _rtl_monitors="
+1d906606783334e3182e2cbd245ea88a
 6677d5f74e2f795bc14c9720f6dca12d
 "
 
