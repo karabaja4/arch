@@ -3,7 +3,7 @@
         "name": "udhcpc",
         "enabled": true,
         "user": "root",
-        "command": "/usr/bin/udhcpc -nqfv -i eth0"
+        "command": "/home/igor/arch/scripts/dhcp.sh"
     },
     {
         "name": "ntpd",
