@@ -18,4 +18,4 @@ _cmd 'AT+CMGL="ALL"'
 _cmd 'AT+CMGD=0,4'
 
 # qmicli -d /dev/cdc-wdm0 --device-open-proxy --dms-swi-get-usb-composition
-# qmicli -d /dev/cdc-wdm0 --device-open-proxy --dms-swi-set-usb-composition=6
+# qmicli -d /dev/cdc-wdm0 --device-open-proxy --dms-swi-set-usb-composition=8
