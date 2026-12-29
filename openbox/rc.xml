@@ -30,19 +30,19 @@
     <animateIconify>no</animateIconify>
     <font place="ActiveOnScreenDisplay">
       <name>Roboto</name>
-      <size>8</size>
+      <size>11</size>
       <weight>Bold</weight>
       <slant>Normal</slant>
     </font>
     <font place="InactiveOnScreenDisplay">
       <name>Roboto</name>
-      <size>8</size>
+      <size>11</size>
       <weight>Bold</weight>
       <slant>Normal</slant>
     </font>
     <font place="MenuItem">
       <name>Roboto</name>
-      <size>8</size>
+      <size>9</size>
       <weight>Bold</weight>
       <slant>Normal</slant>
     </font>
