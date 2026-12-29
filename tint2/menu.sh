@@ -39,8 +39,8 @@ kvirc)
 flameshot)
     _run /home/igor/arch/scripts/flameshot.sh
     ;;
-onlyoffice)
-    _run onlyoffice-desktopeditors
+office)
+    _run euro-office-euro-office
     ;;
 vncviewer)
     _run vncviewer

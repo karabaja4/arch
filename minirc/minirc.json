@@ -1,9 +1,9 @@
 [
     {
-        "name": "udhcpc",
-        "enabled": false,
+        "name": "dhcpcd",
+        "enabled": true,
         "user": "root",
-        "command": "/usr/bin/udhcpc -nqfv -i eth0"
+        "command": "/usr/bin/dhcpcd --oneshot --ipv4only eth0"
     },
     {
         "name": "ntpd",
